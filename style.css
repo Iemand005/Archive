@@ -114,6 +114,7 @@ article {
 
 article.vos {
 	display: flex;
+	flex-direction: row;
 	flex-wrap: wrap;
 	gap: 1rem;
 }
@@ -139,10 +140,6 @@ section {
 	box-shadow: var(--shadow);
 	transition: transform 0.2s ease, box-shadow 0.2s ease;
 	overflow: hidden;
-}
-
-section:hover {
-	transform: translateY(-2px);
 }
 
 h2, p {
