@@ -113,9 +113,8 @@ h1::after {
 }
 
 article {
-	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
-	gap: 0.75rem;
+	display: flex;
+	flex-direction: column;
 }
 
 section {
