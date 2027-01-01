@@ -109,6 +109,22 @@ h1::after {
 article {
 	display: flex;
 	flex-direction: column;
+	gap: 1rem;
+}
+
+article.vos {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem;
+}
+
+article.vos > h2 {
+	flex-basis: 100%;
+}
+
+article.vos > section {
+	flex: 1 1 0;
+	min-width: 0;
 }
 
 section {
