@@ -123,8 +123,12 @@ article.vos > h2 {
 }
 
 article.vos > section {
-	flex: 1 1 0;
+	flex: 1 1 280px;
 	min-width: 0;
+}
+
+article.vos iframe {
+	min-height: 200px;
 }
 
 section {
